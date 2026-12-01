@@ -200,7 +200,7 @@ if VALID:
     st.sidebar.metric("Nilai S (Pers. 9)", f"{es['S']:.5f}", f"AES {ea_['S']:.5f}", delta_color="off")
 
 st.title("Konstruksi S-box Modifikasi AES dan Enkripsi Citra")
-st.caption("Proyek mata kuliah Kriptografi — S-box 8-bit dari polinomial irredusibel × matriks afin × konstanta 8-bit, "
+st.caption("Proyek mata kuliah Kriptografi - S-box 8-bit dari polinomial irredusibel × matriks afin × konstanta 8-bit, "
            "pengujian kriptografi, serta enkripsi/dekripsi teks dan citra yang dapat dibalik.")
 
 tabs = st.tabs(["1. Rekonstruksi Jurnal", "2. S-box", "3. Pengujian S-box", "4. Eksplorasi",
