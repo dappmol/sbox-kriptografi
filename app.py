@@ -89,7 +89,7 @@ invertible = rank_gf2(K) == 8
 S = build_sbox(K, C, poly)
 
 st.title("Konstruksi S-box — Modifikasi AES S-box")
-st.caption("Metode: eksplorasi polinomial irredusibel & matriks afin "
+st.caption("Metode: eksplorasi polinomial irredusibel & matriks afin")
 
 tab1, tab2, tab3, tab4 = st.tabs(["① Konstruksi S-box", "② Uji Kekuatan",
                                   "③ Eksplorasi Kandidat", "④ Demo Enkripsi AES"])
